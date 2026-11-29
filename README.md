@@ -3,7 +3,7 @@
 **Web and Systems Developer**
 
 TypeScript · C · C++ · Odin · Go · Python · Linux
-[Versão em português](README.md)
+
 ## About
 
 I work across web development and systems programming, with a focus on algorithms, applied mathematics, and low-level computing.
@@ -77,3 +77,5 @@ A web application for organizing a music library, using Supabase as its backend.
 - LinkedIn: [linkedin.com/in/caetanoag](https://linkedin.com/in/caetanoag)
 - GitHub: [github.com/Caetanoag](https://github.com/Caetanoag)
 - LeetCode: [leetcode.com/u/caetanoag](https://leetcode.com/u/caetanoag)
+
+[Versão em português](README.pt.md)
