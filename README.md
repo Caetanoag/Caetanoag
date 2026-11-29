@@ -1,48 +1,77 @@
-# Caetano G.
-Web and Systems Developer | TypeScript | C | C++ | Odin | Golang
+Caetano G.
 
-## About Me
-[![Português](https://img.shields.io/badge/Language-Português-333333?style=flat-square)](./README.pt.md)<br>
+Web and Systems Developer
 
-My focus in programming has always been in areas related to mathematics and security. Over time, I began developing low-level applications in **C**, **C++**, and **Go**, while simultaneously building graphics applications in **TypeScript** using my own framework, [Vectra](https://github.com/caetanoag/Vectra), built on the **OOP** paradigm.  
+TypeScript · C · C++ · Odin · Go · Python · Linux
 
-- **Emphasis on Web Development:** 2 years of practical experience with TypeScript creating games, simulations, and mathematical demonstrations. In the full-stack ecosystem, I work with **Express**, **HTML5**, **CSS3**, **JavaScript**, **PostgreSQL**, **Redis**, and **Docker**.
-- **Low-Level for Efficiency:** I use C, C++, Odin, and Go to build CLI tools for **Linux**. I connect this ecosystem to the web using **WebAssembly**.
-- **Machine Learning:** I apply mathematical models and neural networks in **Python**, combining knowledge from **NVIDIA** workshops with practical projects on **ESP32**.
-- **Linux Development:** I built my desktop environment from scratch—developing custom tools in **C** and **Bash**, tweaking dotfiles, and compiling programs. I am an open-source contributor, such as in [Kalker](https://github.com/PaddiM8/kalker), where I resolved integer overflow edge cases in **Rust** using **TDD**.
+About
 
----
+I work across web development and systems programming, with a focus on algorithms, applied mathematics, and low-level computing.
 
-## Skills
+My projects include graphics libraries, mathematical modeling tools, command-line utilities, and web applications. I primarily use TypeScript, C, C++, and Odin, along with Python for machine learning and scientific computing projects.
 
-| Category | Technologies |
-| :--- | :--- |
-| **Primary Languages** | TypeScript, C, C++, Odin, Bash |
-| **Secondary Languages** | Go, Rust, Python, JavaScript |
-| **Technologies** | Express, HTML5, CSS3, WebAssembly, PostgreSQL, Docker, Redis |
-| **Patterns & Practices** | Object-Oriented Programming, Test-Driven Development |
-| **Operating Systems** | Linux (Bash, Zsh), Windows (PowerShell 7) |
+Technologies
 
----
+Area| Technologies
+Primary languages| TypeScript, C, C++, Odin, Bash
+Other languages| Go, Python, Rust, JavaScript
+Web development| Node.js, Express, HTML5, CSS3
+Databases| PostgreSQL, Redis
+Tools| Linux, Docker, Git
+Other| WebAssembly, Canvas API
 
-## Featured Projects
+Projects
 
-### [Vectra](https://github.com/Caetanoag/Vectra)
-A programming framework developed in **TypeScript** featuring mathematical primitives and an **API** that abstracts the browser's native **CanvasRenderingContext2D**. 
-* **Tech Stack:** TypeScript, HTML5
-* **Demos:** [vectra-examples](https://caetanoag.github.io/vectra-examples)
+"Vectra" (https://github.com/Caetanoag/Vectra)
 
-### [CriptoBitwise](https://github.com/Caetanoag/cripto-bitwise)
-An original cryptography algorithm built with a focus on bitwise manipulation and mathematical foundations. The repository documents the underlying theory and architectural decisions in detail.
-* **Tech Stack:** Vanilla JavaScript (ES6+), BigInt, Web Crypto API (`crypto.getRandomValues`)
+A TypeScript graphics library for 2D applications in the browser. Implements vector and matrix operations, geometric transformations, primitives, and an API built on top of the Canvas API.
 
-### [LaTeX-Editor](https://github.com/Caetanoag/LaTeX-Editor)
-Self-hosted and browser-based collaborative LaTeX editor for enterprise use.
+"LaTeX-Editor" (https://github.com/Caetanoag/LaTeX-Editor)
 
-* **Tech Stack**: TypeScript, Express.js, PostgreSQL, Docker, HTML5, CSS3, Bun.
+A browser-based LaTeX editor with project management, authentication, access control, and server-side PDF compilation.
 
----
+Technologies: TypeScript, Express, PostgreSQL, Docker, and Bun.
 
-## Contact
-* Email: caetanogoncalves.alves@gmail.com | caetanogoncalves@proton.me
-* LinkedIn: [caetanoag](https://linkedin.com/in/caetanoag)
+"Math2STL" (https://github.com/Caetanoag/Math2STL)
+
+A Python application that converts mathematical equations into 3D models in STL format.
+
+"CriptoBitwise" (https://github.com/Caetanoag/cripto-bitwise)
+
+An experimental cryptographic algorithm implementation using bitwise operations, "BigInt", and the Web Crypto API.
+
+A personal project exploring cryptographic algorithms and low-level operations.
+
+"gh-calendar" (https://github.com/Caetanoag/gh-calendar)
+
+A CLI tool for displaying the GitHub contribution calendar directly in the terminal.
+
+"Maze Solver" (https://github.com/Caetanoag/maze-solver)
+
+A JavaScript application that generates mazes and finds paths using Dijkstra's algorithm.
+
+"Music Library" (https://github.com/Caetanoag/music-library)
+
+A web application for organizing a music library, using Supabase as its backend.
+
+Open Source Contributions
+
+- "ytm-player" (https://github.com/peternaame-boop/ytm-player/pull/198): implemented the "ytm play-index" command, allowing tracks to be selected and played by their queue position through the CLI and IPC.
+- "Kalker" (https://github.com/PaddiM8/kalker/pull/190): fixed the handling of zero and imaginary values in engineering notation, including overflow cases involving "log10(0)". Implemented in Rust.
+
+Areas of Study
+
+- Systems programming and low-level computing.
+- Algorithms and data structures.
+- Applied mathematics and linear algebra.
+- Computer graphics and simulation.
+- Computer security and cryptography.
+- Linux and command-line tools.
+- Machine learning and signal processing.
+
+Contact
+
+- Email: "caetanogoncalves.alves@gmail.com" (mailto:caetanogoncalves.alves@gmail.com)
+- Alternative email: "caetanogoncalves@proton.me" (mailto:caetanogoncalves@proton.me)
+- LinkedIn: "linkedin.com/in/caetanoag" (https://linkedin.com/in/caetanoag)
+- GitHub: "github.com/Caetanoag" (https://github.com/Caetanoag)
