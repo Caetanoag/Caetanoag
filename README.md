@@ -3,7 +3,7 @@
 **Web and Systems Developer**
 
 TypeScript · C · C++ · Odin · Go · Python · Linux
-
+[Versão em português](README.md)
 ## About
 
 I work across web development and systems programming, with a focus on algorithms, applied mathematics, and low-level computing.
