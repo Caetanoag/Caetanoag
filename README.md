@@ -104,9 +104,9 @@ I rely on open-source software in my daily workflow, so contributing back to the
       </td>
       <td>
         <img
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=caetanoag&layout=compact&hide_border=true&theme=transparent"
+          src="https://github-readme-stats.vercel.app/api/top-langs/?username=caetanoag&layout=compact&hide_border=true&theme=transparent&hide=CSS,HTML,Jupyter%20Notebook"
           height="165"
-          alt="Most Used Languages"
+          alt="Top Languages"
         />
       </td>
     </tr>
