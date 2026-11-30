@@ -1,81 +1,114 @@
-# Caetano G.
 
-**Web and Systems Developer**
+<div align="center">
+  <h1>Caetano A. G.</h1>
 
-TypeScript · C · C++ · Odin · Go · Python · Linux
+  <h3>Software Engineer | Systems & Low-Level Programming</h3>
 
-## About
+  <p>
+    <a href="https://github.com/caetanoag">GitHub</a> ·
+    <a href="https://linkedin.com/in/caetanoag">LinkedIn</a> ·
+    <a href="https://leetcode.com/u/caetanoag/">LeetCode</a>
+  </p>
+</div>
 
-I work across web development and systems programming, with a focus on algorithms, applied mathematics, and low-level computing.
+---
 
-My projects include graphics libraries, mathematical modeling tools, command-line utilities, and web applications. I primarily use TypeScript, C, C++, and Odin, along with Python for machine learning and scientific computing projects.
+## About Me
 
-## Technologies
+I'm a software developer with a strong interest in computer science fundamentals, systems programming, and mathematical computing.
 
-| Area | Technologies |
-|---|---|
-| Primary languages | TypeScript, C, C++, Odin, Bash |
-| Other languages | Go, Python, Rust, JavaScript |
-| Web development | Node.js, Express, HTML5, CSS3 |
-| Databases | PostgreSQL, Redis |
-| Tools | Linux, Docker, Git |
-| Other | WebAssembly, Canvas API |
+I enjoy understanding how things work under the hood, designing abstractions, and building software from the ground up. My interests range from low-level programming and operating systems to graphics, algorithms, and scientific computing.
 
-## Projects
+I value simplicity, performance, and well-designed software.
 
-### [Vectra](https://github.com/Caetanoag/Vectra)
+## Tech Stack
 
-A TypeScript graphics library for 2D applications in the browser. Implements vector and matrix operations, geometric transformations, primitives, and an API built on top of the Canvas API.
+**Languages**
 
-### [LaTeX-Editor](https://github.com/Caetanoag/LaTeX-Editor)
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,rust,go,odin,ts,python" />
+</p>
 
-A browser-based LaTeX editor with project management, authentication, access control, and server-side PDF compilation.
+**Tools & Technologies**
 
-**Technologies:** TypeScript, Express, PostgreSQL, Docker, and Bun.
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,postgres,redis,nodejs" />
+</p>
 
-### [Math2STL](https://github.com/Caetanoag/Math2STL)
+**Other interests:** WebAssembly, Canvas API, computer graphics, cryptography and machine learning.
 
-A Python application that converts mathematical equations into 3D models in STL format.
+## Featured Projects
 
-### [CriptoBitwise](https://github.com/Caetanoag/cripto-bitwise)
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/caetanoag/Vectra">Vectra</a></h3>
+      <p>
+        A 2D graphics library focused on vector mathematics, matrices, geometric transformations, and rendering abstractions.
+      </p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/caetanoag/LaTeX-Editor">LaTeX Editor</a></h3>
+      <p>
+        A self-hosted LaTeX editing environment with project management and PDF compilation capabilities.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/caetanoag/Math2STL">Math2STL</a></h3>
+      <p>
+        A tool for converting mathematical equations into 3D printable models.
+      </p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/caetanoag/gh-calendar">gh-calendar</a></h3>
+      <p>
+        A terminal-based GitHub contribution calendar.
+      </p>
+    </td>
+  </tr>
+</table>
 
-An experimental cryptographic algorithm implementation using bitwise operations, `BigInt`, and the Web Crypto API.
+## Areas of Interest
 
-A personal project exploring cryptographic algorithms and low-level operations.
+- Systems Programming & Operating Systems
+- Algorithms & Data Structures
+- Computer Graphics & Computational Geometry
+- Applied Mathematics & Scientific Computing
+- Cryptography & Computer Architecture
+- Machine Learning
 
-### [gh-calendar](https://github.com/Caetanoag/gh-calendar)
-
-A CLI tool for displaying the GitHub contribution calendar directly in the terminal.
-
-### [Maze Solver](https://github.com/Caetanoag/maze-solver)
-
-A JavaScript application that generates mazes and finds paths using Dijkstra's algorithm.
-
-### [Music Library](https://github.com/Caetanoag/music-library)
-
-A web application for organizing a music library, using Supabase as its backend.
+---
 
 ## Open Source Contributions
 
-- **[ytm-player](https://github.com/peternaame-boop/ytm-player/pull/198):** implemented the `ytm play-index` command, allowing tracks to be selected and played by their queue position through the CLI and IPC.
-- **[Kalker](https://github.com/PaddiM8/kalker/pull/190):** fixed the handling of zero and imaginary values in engineering notation, including overflow cases involving `log10(0)`. Implemented in Rust.
+I rely on open-source software in my daily workflow, so contributing back to the projects I use feels like a natural way to give back to the community.
 
-## Areas of Study
+- [**Kalker**](https://github.com/PaddiM8/kalker) — Fixed edge cases in engineering notation, including values with negative exponents, zero, and imaginary numbers. Improved numerical handling, prevented overflow, and added regression tests. ([PR #190](https://github.com/PaddiM8/kalker/pull/190) · [PR #192](https://github.com/PaddiM8/kalker/pull/192))
+- [**ytm-player**](https://github.com/peternaame-boop/ytm-player) — Implemented `ytm play-index`, adding CLI and IPC support for selecting tracks by queue position, with index validation and shuffled queue support. ([PR #198](https://github.com/peternaame-boop/ytm-player/pull/198))
 
-- Systems programming and low-level computing.
-- Algorithms and data structures.
-- Applied mathematics and linear algebra.
-- Computer graphics and simulation.
-- Computer security and cryptography.
-- Linux and command-line tools.
-- Machine learning and signal processing.
+---
 
-## Contact
+## GitHub Activity
 
-- Email: [caetanogoncalves.alves@gmail.com](mailto:caetanogoncalves.alves@gmail.com)
-- Alternative email: [caetanogoncalves@proton.me](mailto:caetanogoncalves@proton.me)
-- LinkedIn: [linkedin.com/in/caetanoag](https://linkedin.com/in/caetanoag)
-- GitHub: [github.com/Caetanoag](https://github.com/Caetanoag)
-- LeetCode: [leetcode.com/u/caetanoag](https://leetcode.com/u/caetanoag)
-
-[Versão em português](README.pt.md)
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <img
+          src="https://github-readme-stats.vercel.app/api?username=caetanoag&show_icons=true&hide_border=true&theme=transparent&hide_rank=true"
+          height="165"
+          alt="GitHub Statistics"
+        />
+      </td>
+      <td>
+        <img
+          src="https://github-readme-stats.vercel.app/api/top-langs/?username=caetanoag&layout=compact&hide_border=true&theme=transparent"
+          height="165"
+          alt="Most Used Languages"
+        />
+      </td>
+    </tr>
+  </table>
+</div>
