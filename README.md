@@ -97,14 +97,14 @@ I rely on open-source software in my daily workflow, so contributing back to the
     <tr>
       <td>
         <img
-          src="https://github-readme-stats.vercel.app/api?username=caetanoag&show_icons=true&hide_border=true&theme=transparent&hide_rank=true"
+          src="./assets/widgets/stats.svg"
           height="165"
           alt="GitHub Statistics"
         />
       </td>
       <td>
         <img
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=caetanoag&layout=compact&hide_border=true&theme=transparent&hide=CSS,HTML,Jupyter%20Notebook"
+          src="./assets/widgets/languages.svg"
           height="165"
           alt="Top Languages"
         />
