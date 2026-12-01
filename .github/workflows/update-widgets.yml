@@ -1,0 +1,44 @@
+name: Update README widgets
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme-widgets
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Run tests
+        run: python3 -B -m unittest discover -s tests
+
+      - name: Generate widgets
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/generate_widgets.py
+
+      - name: Commit updated widgets
+        shell: bash
+        run: |
+          widgets=(assets/widgets/stats.svg assets/widgets/languages.svg)
+          git add -- "${widgets[@]}"
+          if git diff --cached --quiet -- "${widgets[@]}"; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'chore: update README widgets' -- "${widgets[@]}"
+          git push origin "HEAD:$GITHUB_REF"
