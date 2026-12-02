@@ -1,70 +1,45 @@
-
-<div align="center">
-  <h1>Caetano A. G.</h1>
-
-  <h3>Software Engineer | Systems & Low-Level Programming</h3>
-
-  <p>
-    <a href="https://github.com/caetanoag">GitHub</a> ·
-    <a href="https://linkedin.com/in/caetanoag">LinkedIn</a> ·
-    <a href="https://leetcode.com/u/caetanoag/">LeetCode</a>
-  </p>
-</div>
-
----
-
 ## About Me
 
-I'm a software developer with a strong interest in computer science fundamentals, systems programming, and mathematical computing.
+I'm a software developer interested in systems programming, Linux, and
+mathematical computing.
 
-I enjoy understanding how things work under the hood, designing abstractions, and building software from the ground up. My interests range from low-level programming and operating systems to graphics, algorithms, and scientific computing.
-
-I value simplicity, performance, and well-designed software.
-
-## Tech Stack
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,rust,go,odin,ts,python" />
-</p>
-
-**Tools & Technologies**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,postgres,redis,nodejs" />
-</p>
-
-**Other interests:** WebAssembly, Canvas API, computer graphics, cryptography and machine learning.
+I build desktop applications, command-line tools, and software that explores
+the relationship between mathematics and computing. I enjoy understanding
+how things work under the hood and value simplicity, performance, and
+well-designed software.
 
 ## Featured Projects
 
 <table>
   <tr>
     <td width="50%">
-      <h3><a href="https://github.com/caetanoag/Vectra">Vectra</a></h3>
+      <h3><a href="https://github.com/caetanoag/quickmusic">QuickMusic</a></h3>
       <p>
-        A 2D graphics library focused on vector mathematics, matrices, geometric transformations, and rendering abstractions.
+        A Linux desktop player for YouTube Music, built with C++ and Qt Quick.
+        It supports browsing, search, playlists, and playback queue management.
       </p>
     </td>
     <td width="50%">
-      <h3><a href="https://github.com/caetanoag/LaTeX-Editor">LaTeX Editor</a></h3>
+      <h3><a href="https://github.com/caetanoag/Math2STL">Math2STL</a></h3>
       <p>
-        A self-hosted LaTeX editing environment with project management and PDF compilation capabilities.
+        A desktop and command-line tool that turns mathematical surfaces into
+        3D-printable STL models, with assembly previews and DXF layouts.
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3><a href="https://github.com/caetanoag/Math2STL">Math2STL</a></h3>
+      <h3><a href="https://github.com/caetanoag/LaTeX-Editor">LaTeX Editor</a></h3>
       <p>
-        A tool for converting mathematical equations into 3D printable models.
+        A self-hosted LaTeX editing environment with workspaces, project
+        management, and PDF compilation.
       </p>
     </td>
     <td width="50%">
-      <h3><a href="https://github.com/caetanoag/gh-calendar">gh-calendar</a></h3>
+      <h3><a href="https://github.com/caetanoag/Vectra">Vectra</a></h3>
       <p>
-        A terminal-based GitHub contribution calendar.
+        A 2D graphics library focused on vector mathematics, matrices,
+        geometric transformations, and rendering abstractions.
       </p>
     </td>
   </tr>
