@@ -1,4 +1,4 @@
-# Caetano Alves Gonçalves
+# Caetano A. Gonçalves
 
 **Software Developer · Web & Systems**
 
