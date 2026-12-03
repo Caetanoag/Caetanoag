@@ -69,14 +69,3 @@ Generate 3D-printable STL models from mathematical surfaces through desktop and 
 ## Areas of Interest
 
 Systems Programming · Scientific Computing · Applied Mathematics · Computer Graphics · Linux · Natural Language Processing
-
-## GitHub Activity
-
-<div align="center">
-  <table>
-    <tr>
-      <td><img src="./assets/widgets/stats.svg" height="165" alt="GitHub Statistics" /></td>
-      <td><img src="./assets/widgets/languages.svg" height="165" alt="Top Languages" /></td>
-    </tr>
-  </table>
-</div>
