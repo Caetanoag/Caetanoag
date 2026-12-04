@@ -24,7 +24,7 @@ Technical student in Internet Computing at IFRS, with experience in educational 
 | Project | Focus | Core stack |
 | --- | --- | --- |
 | [Axioma](https://github.com/Caetanoag/Axioma) | Self-hosted web applications | TypeScript, Bun, Express, PostgreSQL, Docker |
-| [QuickMusic](https://github.com/Caetanoag/quickmusic) | Native desktop and systems programming | C++17, Qt, QML, Linux, IPC |
+| [Paraelio](https://github.com/Caetanoag/Paraelio) | Native desktop and systems programming | C++17, Qt, QML, Linux, IPC |
 | [Math2STL](https://github.com/Caetanoag/Math2STL) | Scientific computing and computational geometry | Python, PyVista, VTK, Tkinter |
 | [Vectra](https://github.com/Caetanoag/Vectra) | 2D rendering and linear algebra | TypeScript, JavaScript, Canvas API |
 
@@ -56,16 +56,16 @@ A browser-based environment for writing, organizing and compiling LaTeX document
 
 ---
 
-### [QuickMusic](https://github.com/Caetanoag/quickmusic)
+### [Paraelio](https://github.com/Caetanoag/Paraelio)
 
 **Native YouTube Music desktop client for Linux.**
 
 A Qt Quick application for music discovery, search, library access and playback queue management, designed for the Linux desktop.
 
 <p align="center">
-  <a href="https://github.com/Caetanoag/quickmusic">
-    <img src="https://raw.githubusercontent.com/Caetanoag/quickmusic/main/assets/queue.png" alt="Playback queue" width="48%">
-    <img src="https://raw.githubusercontent.com/Caetanoag/quickmusic/main/assets/search.png" alt="Music search" width="48%">
+  <a href="https://github.com/Caetanoag/Paraelio">
+    <img src="https://raw.githubusercontent.com/Caetanoag/Paraelio/main/assets/queue.png" alt="Playback queue" width="48%">
+    <img src="https://raw.githubusercontent.com/Caetanoag/Paraelio/main/assets/search.png" alt="Music search" width="48%">
   </a>
 </p>
 
@@ -74,7 +74,7 @@ A Qt Quick application for music discovery, search, library access and playback 
 - Automated backend discovery tests with Qt Test and CTest.
 - CMake-based builds, Linux application packaging and release checksums.
 
-[Source code](https://github.com/Caetanoag/quickmusic) · [Releases](https://github.com/Caetanoag/quickmusic/releases)
+[Source code](https://github.com/Caetanoag/Paraelio) · [Releases](https://github.com/Caetanoag/Paraelio/releases)
 
 ---
 
