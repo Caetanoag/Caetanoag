@@ -7,23 +7,20 @@
   </clipPath>
   <g clip-path="url(#language-bar)">
     <rect x="25" y="47" width="250" height="8" fill="#808080" />
-    <rect x="25.0000" y="47" width="108.6822" height="8" fill="#3178c6" />
-    <rect x="133.6822" y="47" width="48.5992" height="8" fill="#3572a5" />
-    <rect x="182.2814" y="47" width="42.5350" height="8" fill="#f34b7d" />
-    <rect x="224.8164" y="47" width="19.3450" height="8" fill="#f1e05a" />
-    <rect x="244.1614" y="47" width="17.3127" height="8" fill="#44a51c" />
-    <rect x="261.4741" y="47" width="5.5757" height="8" fill="#89e051" />
+    <rect x="25.0000" y="47" width="181.4439" height="8" fill="#3572a5" />
+    <rect x="206.4439" y="47" width="63.2436" height="8" fill="#3178c6" />
+    <rect x="269.6875" y="47" width="5.0449" height="8" fill="#f1e05a" />
+    <rect x="274.7324" y="47" width="0.2234" height="8" fill="#868e96" />
+    <rect x="274.9558" y="47" width="0.0442" height="8" fill="#f34b7d" />
   </g>
-  <circle cx="29" cy="74" r="4" fill="#3178c6" />
-  <text x="37" y="78">TypeScript 43.47%</text>
-  <circle cx="158" cy="74" r="4" fill="#3572a5" />
-  <text x="166" y="78">Python 19.44%</text>
-  <circle cx="29" cy="97" r="4" fill="#f34b7d" />
-  <text x="37" y="101">C++ 17.01%</text>
-  <circle cx="158" cy="97" r="4" fill="#f1e05a" />
-  <text x="166" y="101">JavaScript 7.74%</text>
-  <circle cx="29" cy="120" r="4" fill="#44a51c" />
-  <text x="37" y="124">QML 6.93%</text>
-  <circle cx="158" cy="120" r="4" fill="#89e051" />
-  <text x="166" y="124">Shell 2.23%</text>
+  <circle cx="29" cy="74" r="4" fill="#3572a5" />
+  <text x="37" y="78">Python 72.58%</text>
+  <circle cx="158" cy="74" r="4" fill="#3178c6" />
+  <text x="166" y="78">TypeScript 25.30%</text>
+  <circle cx="29" cy="97" r="4" fill="#f1e05a" />
+  <text x="37" y="101">JavaScript 2.02%</text>
+  <circle cx="158" cy="97" r="4" fill="#868e96" />
+  <text x="166" y="101">CMake 0.09%</text>
+  <circle cx="29" cy="120" r="4" fill="#f34b7d" />
+  <text x="37" y="124">C++ 0.02%</text>
 </svg>
