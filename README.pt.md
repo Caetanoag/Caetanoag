@@ -8,7 +8,7 @@
 
 Sou Caetano A. Gonçalves, desenvolvedor de software e fundador da [Paraelio](https://github.com/Paraelio), uma organização independente dedicada a aplicações e ferramentas de desenvolvimento práticas, eficientes e confiáveis.
 
-Trabalho com aplicações nativas para Linux, software web self-hosted, computação científica e automação de engenharia. Estudo Informática para Internet no IFRS e tenho experiência em tecnologia educacional, matemática aplicada e fabricação digital.
+Trabalho com aplicações nativas para Linux, software web self-hosted, computação científica e automação de engenharia.
 
 **Disponível para oportunidades de estágio e desenvolvimento de software júnior.**
 
@@ -103,22 +103,6 @@ TypeScript · Computação gráfica · Álgebra linear
 
 - **[Kalker](https://github.com/PaddiM8/kalker)** — Melhorias na notação de engenharia, tratamento de casos numéricos e overflow, com testes de regressão. [PR #190](https://github.com/PaddiM8/kalker/pull/190) · [PR #192](https://github.com/PaddiM8/kalker/pull/192).
 - **[ytm-player](https://github.com/peternaame-boop/ytm-player)** — Implementação de `ytm play-index`, adicionando suporte CLI e IPC à seleção de músicas pela posição na fila. [PR #198](https://github.com/peternaame-boop/ytm-player/pull/198).
-
-## Pesquisa e formação
-
-**IFRS — Cultura Maker / CITec · Bolsista de tecnologia (2025–2026)**
-
-- Apoio a atividades de programação, robótica, eletrônica e fabricação digital que alcançaram mais de 100 estudantes em 2025.
-- Participação em 15 oficinas que ofereceram 225 vagas em 2026.
-- Desenvolvimento de software educacional e protótipos, levantamento de requisitos e documentação técnica.
-- Contribuição para quatro resumos científicos apresentados entre 2025 e 2026.
-
-**Formação e conquistas**
-
-- IFRS, Campus Rio Grande — Técnico integrado em Informática para Internet (2025–2028, previsão).
-- IMPA — Programa de Iniciação Científica Jr. em matemática, PIC/OBMEP (2025 e 2026).
-- OBMEP — Duas medalhas de bronze estaduais.
-- OBA — Uma medalha de prata nacional.
 
 ## Competências técnicas
 
