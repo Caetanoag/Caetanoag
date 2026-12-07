@@ -8,7 +8,7 @@
 
 I am Caetano A. Gonçalves, a software developer and founder of [Paraelio](https://github.com/Paraelio), an independent software organization building practical, efficient and reliable applications and developer tools.
 
-My work spans native Linux applications, self-hosted web software, scientific computing and engineering automation. I study Internet Computing at IFRS and have experience in educational technology, applied mathematics and digital fabrication.
+My work spans native Linux applications, self-hosted web software, scientific computing and engineering automation.
 
 **Open to internships and junior software development opportunities.**
 
@@ -103,22 +103,6 @@ TypeScript · Computer graphics · Linear algebra
 
 - **[Kalker](https://github.com/PaddiM8/kalker)** — Improved engineering notation, numerical edge cases and overflow handling, with regression tests. [PR #190](https://github.com/PaddiM8/kalker/pull/190) · [PR #192](https://github.com/PaddiM8/kalker/pull/192).
 - **[ytm-player](https://github.com/peternaame-boop/ytm-player)** — Implemented `ytm play-index`, adding CLI and IPC support for selecting tracks by queue position. [PR #198](https://github.com/peternaame-boop/ytm-player/pull/198).
-
-## Research & Education
-
-**IFRS — Cultura Maker / CITec · Technology scholarship recipient (2025–2026)**
-
-- Supported programming, robotics, electronics and digital fabrication activities reaching over 100 students in 2025.
-- Contributed to 15 workshops offering 225 places in 2026.
-- Developed educational software and prototypes, gathered requirements and produced technical documentation.
-- Contributed to four scientific abstracts presented between 2025 and 2026.
-
-**Education and achievements**
-
-- IFRS, Rio Grande Campus — Integrated technical program in Internet Computing (2025–2028, expected).
-- IMPA — Junior scientific initiation in mathematics, PIC/OBMEP (2025 and 2026).
-- OBMEP — Two state-level bronze medals.
-- OBA — One national silver medal.
 
 ## Technical Skills
 
