@@ -58,21 +58,6 @@ C++17 · Qt · QML · Linux · IPC
 
 [Source](https://github.com/Paraelio/music-player) · [Download](https://github.com/Paraelio/music-player/releases/latest)
 
-### [Agent Toolkit](https://github.com/Paraelio/agent-toolkit)
-
-**A deterministic execution layer for AI coding agents.**
-
-Moves repetitive engineering tasks out of the model's reasoning loop through structured CLI tools for Git inspection, diagnostics, test parsing and verification.
-
-- Bounded JSON output, reproducible workflows and local evidence.
-- Provider-independent integration with shell-capable coding agents.
-
-**Engineering result:** a sample C++ diagnostic reduced stdout from 30,685 to 1,896 bytes (94%); a feature verification workflow went from seven calls to one. These measure output size and call count, not token savings. [Benchmark methodology](https://github.com/Paraelio/agent-toolkit/blob/main/docs/benchmarks/results.md).
-
-Go · CLI · Developer tooling · Automation
-
-[Source](https://github.com/Paraelio/agent-toolkit) · [Download](https://github.com/Paraelio/agent-toolkit/releases/latest)
-
 ### [Axioma](https://github.com/Paraelio/axioma)
 
 **Self-hosted LaTeX editor for academic and scientific writing.**
