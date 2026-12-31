@@ -61,9 +61,15 @@ I founded [Paraelio](https://github.com/Paraelio), an open-source organization f
 
 ## Technical background
 
-- **Current focus:** C#, .NET, Lua, Raylib and LÖVE.
-- **Topics of study:** numerical methods, linear algebra, computational geometry and robotic perception.
-- **Additional experience:** C, C++, Python, TypeScript, JavaScript, web development, Linux and Git.
+| Area | Focus |
+| --- | --- |
+| Current development stack | C#, .NET, Raylib-cs, Lua, LÖVE |
+| Implemented algorithms and methods | DDA grid traversal, Marching Squares, discrete Laplacian, explicit Euler integration |
+| Computer graphics and simulation | Scalar fields, grid-based simulations, 2D rendering, vector and matrix operations |
+| Additional programming experience | C, C++, Python, TypeScript, JavaScript and web development |
+| Development practices | Linux, Git, automated testing and technical documentation |
+
+**Currently studying:** applied mathematics, numerical methods, computational geometry and robotic perception.
 
 **Languages:** Portuguese (native) · English (advanced)
 
