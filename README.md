@@ -28,13 +28,13 @@ Projects developed to understand algorithms and numerical methods through practi
 
 ## Paraelio
 
-I founded [Paraelio](https://github.com/Paraelio), an open-source organization focused on building and delivering practical software applications.
+I founded [Paraelio](https://github.com/Paraelio), an open-source organization focused on developing practical software applications through the orchestration of AI coding agents.
 
-| Project | Purpose | Development |
-| --- | --- | --- |
-| **[Math2STL](https://github.com/Paraelio/Math2STL)** | Converts mathematical equations into physical models for 3D printing and laser cutting, addressing educational needs at IFRS. | AI-assisted |
-| **[Paraelio Music](https://github.com/Paraelio/music-player)** | Native YouTube Music desktop client for Linux. | AI-assisted |
-| **[Axioma](https://github.com/Paraelio/axioma)** | Self-hosted LaTeX editor for scientific and academic writing. | AI-assisted |
+| Project | Purpose |
+| --- | --- |
+| **[Math2STL](https://github.com/Paraelio/Math2STL)** | Converts mathematical equations into physical models for 3D printing and laser cutting, addressing educational needs at IFRS. |
+| **[Paraelio Music](https://github.com/Paraelio/music-player)** | Native YouTube Music desktop client for Linux. |
+| **[Axioma](https://github.com/Paraelio/axioma)** | Self-hosted LaTeX editor for scientific and academic writing. |
 
 ## Open-source contributions
 
