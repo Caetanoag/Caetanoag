@@ -6,37 +6,13 @@
 
 Sou desenvolvedor de software e estudante do curso técnico em Informática para Internet no IFRS, Campus Rio Grande.
 
-Exploro como modelos matemáticos e algoritmos podem ser transformados em simulações computacionais, visualizações científicas e ferramentas de engenharia. Meus interesses atuais incluem métodos numéricos, geometria computacional, percepção robótica e sistemas autônomos.
-
-Também sou fundador da [Paraelio](https://github.com/Paraelio), uma organização independente de desenvolvimento de software open source.
+Tenho interesse em matemática aplicada, computação científica e robótica. Meu foco atual é estudar modelos matemáticos e algoritmos, implementá-los sem geração de código por IA e explorar seu comportamento por meio de visualizações interativas.
 
 **Disponível para oportunidades de estágio, desenvolvimento de software júnior e pesquisa aplicada.**
 
-## Projeto em destaque
+## Implementações pessoais
 
-### [Math2STL](https://github.com/Paraelio/Math2STL)
-
-De equações matemáticas a modelos físicos.
-
-Desenvolvido para atender demandas educacionais no IFRS, o Math2STL combina geometria computacional, análise simbólica e visualização científica para gerar modelos destinados à impressão 3D e ao corte a laser.
-
-<p align="center">
-  <a href="https://github.com/Paraelio/Math2STL">
-    <img src="https://raw.githubusercontent.com/Paraelio/Math2STL/main/assets/mount_with_paraelio_logo.png" alt="Superfície matemática montada sobre base de MDF" width="80%">
-  </a>
-</p>
-
-- Modelagem de superfícies explícitas, paramétricas e implícitas, malhas adaptativas e validação geométrica.
-- Análise matemática interativa, interfaces desktop e CLI e exportação para fabricação.
-- Testes automatizados e binários para Linux e Windows.
-
-Python · PyVista · VTK · Tkinter
-
-[Código-fonte](https://github.com/Paraelio/Math2STL) · [Download](https://github.com/Paraelio/Math2STL/releases/latest)
-
-## Computação científica e computação gráfica
-
-Implementações pessoais desenvolvidas para estudar modelos matemáticos, métodos numéricos e algoritmos.
+Projetos desenvolvidos para compreender algoritmos e métodos numéricos na prática.
 
 | Demonstração | Projeto |
 | --- | --- |
@@ -46,36 +22,33 @@ Implementações pessoais desenvolvidas para estudar modelos matemáticos, méto
 
 ### Bibliotecas e experimentos
 
-- **[GraphiCS](https://github.com/Caetanoag/GraphiCS):** biblioteca C# em desenvolvimento para computação científica, computação gráfica e simulações numéricas, expandida conforme as necessidades dos meus projetos pessoais.
-- **[Vectra](https://github.com/Caetanoag/Vectra):** biblioteca TypeScript para computação gráfica 2D, álgebra linear e transformações geométricas sobre a Canvas API.
-- **[LiDAR Visualizer](https://github.com/Caetanoag/lidar-visualizer):** experimento inicial de simulação de um sensor LiDAR simplificado, baseado na minha implementação de raycasting por DDA.
+- **[GraphiCS](https://github.com/Caetanoag/GraphiCS):** biblioteca C# para computação científica, computação gráfica e simulações numéricas, desenvolvida de forma incremental conforme meus projetos exigem novas funcionalidades.
+- **[LiDAR Visualizer](https://github.com/Caetanoag/lidar-visualizer):** experimento inicial de simulação de sensores baseado na minha implementação de raycasting por DDA.
+- **[Vectra](https://github.com/Caetanoag/Vectra):** biblioteca TypeScript para computação gráfica 2D e álgebra linear no navegador.
 
-## Outros projetos de engenharia de software
+## Paraelio
 
-Aplicações selecionadas desenvolvidas na Paraelio.
+Fundei a [Paraelio](https://github.com/Paraelio), uma organização open source dedicada principalmente ao desenvolvimento de software com auxílio de IA. Esses projetos representam uma parte complementar da minha experiência: conceber, desenvolver e entregar aplicações com o apoio de IA.
 
-| Projeto | Aspectos de engenharia |
+| Projeto | Objetivo |
 | --- | --- |
-| **[Paraelio Music](https://github.com/Paraelio/music-player)** | Cliente desktop nativo para Linux em C++ e Qt/QML, com backend de reprodução separado, IPC por sockets Unix, builds automatizados e empacotamento de versões. |
-| **[Axioma](https://github.com/Paraelio/axioma)** | Editor LaTeX self-hosted com compilação de PDF no servidor, controle de acesso por papéis, APIs REST, PostgreSQL e implantação com Docker. |
+| **[Math2STL](https://github.com/Paraelio/Math2STL)** | Transforma equações matemáticas em modelos físicos para impressão 3D e corte a laser, atendendo demandas educacionais no IFRS. |
+| **[Paraelio Music](https://github.com/Paraelio/music-player)** | Cliente desktop nativo do YouTube Music para Linux. |
+| **[Axioma](https://github.com/Paraelio/axioma)** | Editor LaTeX self-hosted para escrita científica e acadêmica. |
 
 ## Contribuições open source
 
 - **[Kalker](https://github.com/PaddiM8/kalker):** correções na notação de engenharia, incluindo zero, valores imaginários e expoentes pequenos. [PR #190](https://github.com/PaddiM8/kalker/pull/190) · [PR #192](https://github.com/PaddiM8/kalker/pull/192).
 - **[ytm-player](https://github.com/peternaame-boop/ytm-player):** implementação da seleção de músicas pela posição na fila, com suporte via CLI e IPC. [PR #198](https://github.com/peternaame-boop/ytm-player/pull/198).
 
-## Competências técnicas
+## Formação técnica e conhecimentos
 
-| Área | Tecnologias e práticas |
-| --- | --- |
-| Programação | C#, C, C++, Python, Lua, TypeScript, JavaScript, Go |
-| Computação científica e gráfica | Simulação numérica, álgebra linear, geometria computacional, Raylib, LÖVE, PyVista, VTK |
-| Sistemas e desktop | Linux, Qt/QML, CMake, Bash, IPC |
-| Web e backend | HTML, CSS, APIs REST, Bun, Node.js, Express, SQL, PostgreSQL, Redis |
-| Engenharia de software | Git, testes automatizados, documentação técnica, Docker, GitHub Actions, CI/CD |
+- **Foco atual:** C#, .NET, Lua, Raylib e LÖVE.
+- **Temas de estudo:** métodos numéricos, álgebra linear, geometria computacional e percepção robótica.
+- **Experiência complementar:** C, C++, Python, TypeScript, JavaScript, desenvolvimento web, Linux e Git.
 
 **Idiomas:** Português (nativo) · Inglês (avançado)
 
 ## Contato
 
-[LinkedIn](https://linkedin.com/in/caetanoag) · [E-mail](mailto:caetanogoncalves.alves@gmail.com) · [Paraelio](https://github.com/Paraelio)
+[LinkedIn](https://linkedin.com/in/caetanoag) · [E-mail](mailto:caetanogoncalves.alves@gmail.com)
