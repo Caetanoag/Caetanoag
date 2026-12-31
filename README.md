@@ -6,37 +6,13 @@
 
 I'm a software developer and a student in the technical program in Internet Computing at IFRS, Campus Rio Grande, Brazil.
 
-I explore how mathematical models and algorithms can be translated into computational simulations, scientific visualization and engineering tools. My current interests include numerical methods, computational geometry, robotic perception and autonomous systems.
-
-I'm also the founder of [Paraelio](https://github.com/Paraelio), an independent open-source software organization.
+I'm interested in applied mathematics, scientific computing and robotics. My current focus is studying mathematical models and algorithms, implementing them without AI-generated code, and exploring their behavior through interactive visualizations.
 
 **Open to internships, junior software development and applied research opportunities.**
 
-## Featured project
+## Personal implementations
 
-### [Math2STL](https://github.com/Paraelio/Math2STL)
-
-From mathematical equations to physical models.
-
-Developed to address educational needs at IFRS, Math2STL combines computational geometry, symbolic analysis and scientific visualization to generate models for 3D printing and laser cutting.
-
-<p align="center">
-  <a href="https://github.com/Paraelio/Math2STL">
-    <img src="https://raw.githubusercontent.com/Paraelio/Math2STL/main/assets/mount_with_paraelio_logo.png" alt="Mathematical surface mounted on a custom MDF base" width="80%">
-  </a>
-</p>
-
-- Explicit, parametric and implicit surface modeling, adaptive meshing and geometric validation.
-- Interactive mathematical analysis, desktop and CLI interfaces, and manufacturing exports.
-- Automated tests and binary releases for Linux and Windows.
-
-Python · PyVista · VTK · Tkinter
-
-[Source](https://github.com/Paraelio/Math2STL) · [Download](https://github.com/Paraelio/Math2STL/releases/latest)
-
-## Scientific computing and computer graphics
-
-Personal implementations developed to study mathematical models, numerical methods and algorithms.
+Projects developed to understand algorithms and numerical methods through practice.
 
 | Demonstration | Project |
 | --- | --- |
@@ -46,36 +22,33 @@ Personal implementations developed to study mathematical models, numerical metho
 
 ### Libraries and experiments
 
-- **[GraphiCS](https://github.com/Caetanoag/GraphiCS):** a C# library in development for scientific computing, computer graphics and numerical simulations, extended as needed by my personal projects.
-- **[Vectra](https://github.com/Caetanoag/Vectra):** a TypeScript library for 2D graphics, linear algebra and geometric transformations using the Canvas API.
-- **[LiDAR Visualizer](https://github.com/Caetanoag/lidar-visualizer):** an early experiment in LiDAR-like sensor simulation based on my DDA raycasting implementation.
+- **[GraphiCS](https://github.com/Caetanoag/GraphiCS):** a C# library for scientific computing, graphics and numerical simulations, developed incrementally as my projects require new functionality.
+- **[LiDAR Visualizer](https://github.com/Caetanoag/lidar-visualizer):** an early sensor simulation experiment based on my DDA raycasting implementation.
+- **[Vectra](https://github.com/Caetanoag/Vectra):** a TypeScript library for browser-based 2D graphics and linear algebra.
 
-## Other software engineering projects
+## Paraelio
 
-Selected applications developed under Paraelio.
+I founded [Paraelio](https://github.com/Paraelio), an open-source organization primarily focused on AI-assisted software development. These projects represent a complementary part of my experience: designing, developing and delivering applications with the support of AI.
 
-| Project | Engineering focus |
+| Project | Purpose |
 | --- | --- |
-| **[Paraelio Music](https://github.com/Paraelio/music-player)** | Native Linux desktop client with C++ and Qt/QML, a separate playback backend, IPC over Unix domain sockets, automated builds and release packaging. |
-| **[Axioma](https://github.com/Paraelio/axioma)** | Self-hosted LaTeX editor with server-side PDF compilation, role-based access control, REST APIs, PostgreSQL and Docker deployment. |
+| **[Math2STL](https://github.com/Paraelio/Math2STL)** | Converts mathematical equations into physical models for 3D printing and laser cutting, addressing educational needs at IFRS. |
+| **[Paraelio Music](https://github.com/Paraelio/music-player)** | Native YouTube Music desktop client for Linux. |
+| **[Axioma](https://github.com/Paraelio/axioma)** | Self-hosted LaTeX editor for scientific and academic writing. |
 
 ## Open-source contributions
 
 - **[Kalker](https://github.com/PaddiM8/kalker):** fixes for engineering notation, including zero, imaginary values and small exponents. [PR #190](https://github.com/PaddiM8/kalker/pull/190) · [PR #192](https://github.com/PaddiM8/kalker/pull/192).
 - **[ytm-player](https://github.com/peternaame-boop/ytm-player):** implemented queue-position selection through the CLI and IPC. [PR #198](https://github.com/peternaame-boop/ytm-player/pull/198).
 
-## Technical skills
+## Technical background
 
-| Area | Technologies and practices |
-| --- | --- |
-| Programming | C#, C, C++, Python, Lua, TypeScript, JavaScript, Go |
-| Scientific computing and graphics | Numerical simulation, linear algebra, computational geometry, Raylib, LÖVE, PyVista, VTK |
-| Systems and desktop | Linux, Qt/QML, CMake, Bash, IPC |
-| Web and backend | HTML, CSS, REST APIs, Bun, Node.js, Express, SQL, PostgreSQL, Redis |
-| Software engineering | Git, automated testing, technical documentation, Docker, GitHub Actions, CI/CD |
+- **Current focus:** C#, .NET, Lua, Raylib and LÖVE.
+- **Topics of study:** numerical methods, linear algebra, computational geometry and robotic perception.
+- **Additional experience:** C, C++, Python, TypeScript, JavaScript, web development, Linux and Git.
 
 **Languages:** Portuguese (native) · English (advanced)
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/caetanoag) · [Email](mailto:caetanogoncalves.alves@gmail.com) · [Paraelio](https://github.com/Paraelio)
+[LinkedIn](https://linkedin.com/in/caetanoag) · [Email](mailto:caetanogoncalves.alves@gmail.com)
