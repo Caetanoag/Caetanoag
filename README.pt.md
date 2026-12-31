@@ -6,7 +6,7 @@
 
 Sou desenvolvedor de software e estudante do curso técnico em Informática para Internet no IFRS, Campus Rio Grande.
 
-Tenho interesse em matemática aplicada, computação científica e robótica. Meu foco atual é estudar modelos matemáticos e algoritmos, implementá-los sem geração de código por IA e explorar seu comportamento por meio de visualizações interativas.
+Tenho interesse em matemática aplicada, computação científica e robótica. Meu foco atual é estudar e implementar modelos matemáticos e algoritmos e explorar seu comportamento por meio de visualizações interativas.
 
 **Disponível para oportunidades de estágio, desenvolvimento de software júnior e pesquisa aplicada.**
 
@@ -16,9 +16,9 @@ Projetos desenvolvidos para compreender algoritmos e métodos numéricos na prá
 
 | Demonstração | Projeto |
 | --- | --- |
-| <a href="https://github.com/Caetanoag/gray-scott-diffusion"><img src="https://raw.githubusercontent.com/Caetanoag/gray-scott-diffusion/main/assets/demonstration.gif" width="220" alt="Padrões emergentes na simulação de Gray-Scott"></a> | **[Gray-Scott Reaction-Diffusion](https://github.com/Caetanoag/gray-scott-diffusion)**<br>Simulação interativa de equações acopladas de reação-difusão, utilizando integração explícita de Euler, um Laplaciano discreto e buffer duplo.<br><br>C# · .NET · Raylib |
-| <a href="https://github.com/Caetanoag/raycasting-dda"><img src="https://raw.githubusercontent.com/Caetanoag/raycasting-dda/main/assets/preview.png" width="220" alt="Travessia de raios por DDA em um ambiente com obstáculos"></a> | **[DDA Raycasting](https://github.com/Caetanoag/raycasting-dda)**<br>Travessia de uma grade com o algoritmo Digital Differential Analyzer para calcular interseções entre raios e obstáculos, como base para simulação de sensores e percepção robótica.<br><br>Lua · LÖVE |
-| <a href="https://github.com/Caetanoag/lua-marcher"><img src="https://raw.githubusercontent.com/Caetanoag/lua-marcher/main/assets/preview.png" width="220" alt="Visualização de metaballs com Marching Squares"></a> | **[Lua Marcher](https://github.com/Caetanoag/lua-marcher)**<br>Implementação reutilizável de Marching Squares para extrair contornos de campos escalares, demonstrada com metaballs em tempo real e interpolação linear.<br><br>Lua · LÖVE |
+| <a href="https://github.com/Caetanoag/gray-scott-diffusion"><img src="https://raw.githubusercontent.com/Caetanoag/gray-scott-diffusion/main/assets/demonstration.gif" width="220" alt="Padrões emergentes na simulação de Gray-Scott"></a> | **[Gray-Scott Reaction-Diffusion](https://github.com/Caetanoag/gray-scott-diffusion)**<br>Simulação interativa de equações acopladas de reação-difusão, utilizando integração explícita de Euler, um Laplaciano discreto e buffer duplo.<br><br>C# · .NET · Raylib<br><br>*Implementação independente* |
+| <a href="https://github.com/Caetanoag/raycasting-dda"><img src="https://raw.githubusercontent.com/Caetanoag/raycasting-dda/main/assets/preview.png" width="220" alt="Travessia de raios por DDA em um ambiente com obstáculos"></a> | **[DDA Raycasting](https://github.com/Caetanoag/raycasting-dda)**<br>Travessia de uma grade com o algoritmo Digital Differential Analyzer para calcular interseções entre raios e obstáculos, como base para simulação de sensores e percepção robótica.<br><br>Lua · LÖVE<br><br>*Implementação independente* |
+| <a href="https://github.com/Caetanoag/lua-marcher"><img src="https://raw.githubusercontent.com/Caetanoag/lua-marcher/main/assets/preview.png" width="220" alt="Visualização de metaballs com Marching Squares"></a> | **[Lua Marcher](https://github.com/Caetanoag/lua-marcher)**<br>Implementação reutilizável de Marching Squares para extrair contornos de campos escalares, demonstrada com metaballs em tempo real e interpolação linear.<br><br>Lua · LÖVE<br><br>*Implementação independente* |
 
 ### Bibliotecas e experimentos
 
@@ -28,13 +28,13 @@ Projetos desenvolvidos para compreender algoritmos e métodos numéricos na prá
 
 ## Paraelio
 
-Fundei a [Paraelio](https://github.com/Paraelio), uma organização open source dedicada principalmente ao desenvolvimento de software com auxílio de IA. Esses projetos representam uma parte complementar da minha experiência: conceber, desenvolver e entregar aplicações com o apoio de IA.
+Fundei a [Paraelio](https://github.com/Paraelio), uma organização open source voltada ao desenvolvimento e à distribuição de aplicações de software.
 
-| Projeto | Objetivo |
-| --- | --- |
-| **[Math2STL](https://github.com/Paraelio/Math2STL)** | Transforma equações matemáticas em modelos físicos para impressão 3D e corte a laser, atendendo demandas educacionais no IFRS. |
-| **[Paraelio Music](https://github.com/Paraelio/music-player)** | Cliente desktop nativo do YouTube Music para Linux. |
-| **[Axioma](https://github.com/Paraelio/axioma)** | Editor LaTeX self-hosted para escrita científica e acadêmica. |
+| Projeto | Objetivo | Desenvolvimento |
+| --- | --- | --- |
+| **[Math2STL](https://github.com/Paraelio/Math2STL)** | Transforma equações matemáticas em modelos físicos para impressão 3D e corte a laser, atendendo demandas educacionais no IFRS. | Auxílio de IA |
+| **[Paraelio Music](https://github.com/Paraelio/music-player)** | Cliente desktop nativo do YouTube Music para Linux. | Auxílio de IA |
+| **[Axioma](https://github.com/Paraelio/axioma)** | Editor LaTeX self-hosted para escrita científica e acadêmica. | Auxílio de IA |
 
 ## Contribuições open source
 
