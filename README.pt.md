@@ -56,6 +56,7 @@ Fundei a [Paraelio](https://github.com/Paraelio), uma organização open source 
 
 ## Contribuições open source
 
+- **[WLANG](https://github.com/Athumjs/wlang):** correção de instruções inválidas em assembly x86-64 geradas por conversões redundantes de ponto flutuante e relato de um problema no tratamento de nomes de módulos em caminhos com hífens. [PR #13 integrado](https://github.com/Athumjs/wlang/pull/13) · [Issue #10](https://github.com/Athumjs/wlang/issues/10).
 - **[Kalker](https://github.com/PaddiM8/kalker):** correções na notação de engenharia, incluindo zero, valores imaginários e expoentes pequenos. [PR #190](https://github.com/PaddiM8/kalker/pull/190) · [PR #192](https://github.com/PaddiM8/kalker/pull/192).
 - **[ytm-player](https://github.com/peternaame-boop/ytm-player):** implementação da seleção de músicas pela posição na fila, com suporte via CLI e IPC. [PR #198](https://github.com/peternaame-boop/ytm-player/pull/198).
 
