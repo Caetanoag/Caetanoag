@@ -34,9 +34,7 @@ I'm interested in applied mathematics, scientific computing and robotics. My cur
   </tr>
 </table>
 
-## Project index
-
-### Personal projects
+## Selected personal projects
 
 | Project | Description |
 | --- | --- |
@@ -44,11 +42,9 @@ I'm interested in applied mathematics, scientific computing and robotics. My cur
 | **[DDA Raycasting](https://github.com/Caetanoag/raycasting-dda)** | Grid traversal and ray intersection visualization using Lua and LÖVE. |
 | **[Lua Marcher](https://github.com/Caetanoag/lua-marcher)** | Marching Squares contour extraction and real-time metaball visualization. |
 | **[GraphiCS](https://github.com/Caetanoag/GraphiCS)** | C# library in development for scientific computing, graphics and numerical simulations. |
-| **[LiDAR Visualizer](https://github.com/Caetanoag/lidar-visualizer)** | Early sensor simulation experiment based on DDA raycasting. |
 | **[Vectra](https://github.com/Caetanoag/Vectra)** | TypeScript library for browser-based 2D graphics and linear algebra. |
-| **[gh-calendar](https://github.com/Caetanoag/gh-calendar)** | TypeScript CLI that visualizes the GitHub contribution calendar in the terminal. |
 
-### Paraelio
+## Paraelio
 
 I founded [Paraelio](https://github.com/Paraelio), an open-source organization focused on developing practical software applications through the orchestration of AI coding agents.
 
