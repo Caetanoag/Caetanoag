@@ -56,6 +56,7 @@ I founded [Paraelio](https://github.com/Paraelio), an open-source organization f
 
 ## Open-source contributions
 
+- **[WLANG](https://github.com/Athumjs/wlang):** fixed invalid x86-64 assembly generated for redundant floating-point casts and reported a module-name handling issue affecting source paths with hyphens. [Merged PR #13](https://github.com/Athumjs/wlang/pull/13) · [Issue #10](https://github.com/Athumjs/wlang/issues/10).
 - **[Kalker](https://github.com/PaddiM8/kalker):** fixes for engineering notation, including zero, imaginary values and small exponents. [PR #190](https://github.com/PaddiM8/kalker/pull/190) · [PR #192](https://github.com/PaddiM8/kalker/pull/192).
 - **[ytm-player](https://github.com/peternaame-boop/ytm-player):** implemented queue-position selection through the CLI and IPC. [PR #198](https://github.com/peternaame-boop/ytm-player/pull/198).
 
