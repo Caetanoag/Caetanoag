@@ -32,9 +32,9 @@ Fundei a [Paraelio](https://github.com/Paraelio), uma organização open source 
 
 | Projeto | Objetivo |
 | --- | --- |
-| **[Math2STL](https://github.com/Paraelio/Math2STL)** | Transforma equações matemáticas em modelos físicos para impressão 3D e corte a laser, atendendo demandas educacionais no IFRS. | Auxílio de IA |
-| **[Paraelio Music](https://github.com/Paraelio/music-player)** | Cliente desktop nativo do YouTube Music para Linux. | Auxílio de IA |
-| **[Axioma](https://github.com/Paraelio/axioma)** | Editor LaTeX self-hosted para escrita científica e acadêmica. | Auxílio de IA |
+| **[Math2STL](https://github.com/Paraelio/Math2STL)** | Transforma equações matemáticas em modelos físicos para impressão 3D e corte a laser, atendendo demandas educacionais no IFRS. |
+| **[Paraelio Music](https://github.com/Paraelio/music-player)** | Cliente desktop nativo do YouTube Music para Linux. |
+| **[Axioma](https://github.com/Paraelio/axioma)** | Editor LaTeX self-hosted para escrita científica e acadêmica. |
 
 ## Contribuições open source
 
