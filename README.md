@@ -30,8 +30,6 @@ Developed to address educational needs at IFRS, Math2STL combines computational 
 - Interactive mathematical analysis, desktop and CLI interfaces, and manufacturing exports.
 - Automated tests and binary releases for Linux and Windows.
 
-**Engineering result:** in the documented localized-peak benchmark, adaptive meshing reduced the triangle count from 66,560 to 7,848 (88.2% fewer), while the measured maximum height error changed from 0.0152 mm to 0.0162 mm. [Benchmark and reproduction instructions](https://github.com/Paraelio/Math2STL#adaptive-meshing).
-
 Python · PyVista · VTK · Tkinter
 
 [Source](https://github.com/Paraelio/Math2STL) · [Download](https://github.com/Paraelio/Math2STL/releases/latest)
