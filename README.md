@@ -10,27 +10,49 @@ I'm interested in applied mathematics, scientific computing and robotics. My cur
 
 **Open to internships, junior software development and applied research opportunities.**
 
-## Personal implementations
+## Project gallery
 
-Projects developed to understand algorithms and numerical methods through practice.
+<!-- Curated gallery: keep at most six previews, arranged in up to two rows of three. -->
 
-| Demonstration | Project |
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/Caetanoag/gray-scott-diffusion"><img src="https://raw.githubusercontent.com/Caetanoag/gray-scott-diffusion/main/assets/demonstration.gif" width="240" alt="Emergent patterns in the Gray-Scott simulation"></a>
+      <br>
+      <a href="https://github.com/Caetanoag/gray-scott-diffusion"><strong>Gray-Scott</strong></a>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/Caetanoag/raycasting-dda"><img src="https://raw.githubusercontent.com/Caetanoag/raycasting-dda/main/assets/preview.png" width="240" alt="DDA ray traversal in an environment with obstacles"></a>
+      <br>
+      <a href="https://github.com/Caetanoag/raycasting-dda"><strong>DDA Raycasting</strong></a>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/Caetanoag/lua-marcher"><img src="https://raw.githubusercontent.com/Caetanoag/lua-marcher/main/assets/preview.png" width="240" alt="Metaball visualization using Marching Squares"></a>
+      <br>
+      <a href="https://github.com/Caetanoag/lua-marcher"><strong>Marching Squares</strong></a>
+    </td>
+  </tr>
+</table>
+
+## Project index
+
+### Personal projects
+
+| Project | Description |
 | --- | --- |
-| <a href="https://github.com/Caetanoag/gray-scott-diffusion"><img src="https://raw.githubusercontent.com/Caetanoag/gray-scott-diffusion/main/assets/demonstration.gif" width="220" alt="Emergent patterns in the Gray-Scott simulation"></a> | **[Gray-Scott Reaction-Diffusion](https://github.com/Caetanoag/gray-scott-diffusion)**<br>Interactive simulation of coupled reaction-diffusion equations using explicit Euler integration, a discrete Laplacian and double buffering.<br><br>C# · .NET · Raylib |
-| <a href="https://github.com/Caetanoag/raycasting-dda"><img src="https://raw.githubusercontent.com/Caetanoag/raycasting-dda/main/assets/preview.png" width="220" alt="DDA ray traversal in an environment with obstacles"></a> | **[DDA Raycasting](https://github.com/Caetanoag/raycasting-dda)**<br>Grid traversal using the Digital Differential Analyzer to compute intersections between rays and obstacles, as a foundation for sensor simulation and robotic perception.<br><br>Lua · LÖVE |
-| <a href="https://github.com/Caetanoag/lua-marcher"><img src="https://raw.githubusercontent.com/Caetanoag/lua-marcher/main/assets/preview.png" width="220" alt="Metaball visualization using Marching Squares"></a> | **[Lua Marcher](https://github.com/Caetanoag/lua-marcher)**<br>Reusable Marching Squares implementation for extracting contours from scalar fields, demonstrated through real-time metaballs and linear interpolation.<br><br>Lua · LÖVE |
+| **[Gray-Scott Reaction-Diffusion](https://github.com/Caetanoag/gray-scott-diffusion)** | Interactive numerical simulation of the Gray-Scott model using C# and Raylib. |
+| **[DDA Raycasting](https://github.com/Caetanoag/raycasting-dda)** | Grid traversal and ray intersection visualization using Lua and LÖVE. |
+| **[Lua Marcher](https://github.com/Caetanoag/lua-marcher)** | Marching Squares contour extraction and real-time metaball visualization. |
+| **[GraphiCS](https://github.com/Caetanoag/GraphiCS)** | C# library in development for scientific computing, graphics and numerical simulations. |
+| **[LiDAR Visualizer](https://github.com/Caetanoag/lidar-visualizer)** | Early sensor simulation experiment based on DDA raycasting. |
+| **[Vectra](https://github.com/Caetanoag/Vectra)** | TypeScript library for browser-based 2D graphics and linear algebra. |
+| **[gh-calendar](https://github.com/Caetanoag/gh-calendar)** | TypeScript CLI that visualizes the GitHub contribution calendar in the terminal. |
 
-### Libraries and experiments
-
-- **[GraphiCS](https://github.com/Caetanoag/GraphiCS):** a C# library for scientific computing, graphics and numerical simulations, developed incrementally as my projects require new functionality.
-- **[LiDAR Visualizer](https://github.com/Caetanoag/lidar-visualizer):** an early sensor simulation experiment based on my DDA raycasting implementation.
-- **[Vectra](https://github.com/Caetanoag/Vectra):** a TypeScript library for browser-based 2D graphics and linear algebra.
-
-## Paraelio
+### Paraelio
 
 I founded [Paraelio](https://github.com/Paraelio), an open-source organization focused on developing practical software applications through the orchestration of AI coding agents.
 
-| Project | Purpose |
+| Project | Description |
 | --- | --- |
 | **[Math2STL](https://github.com/Paraelio/Math2STL)** | Converts mathematical equations into physical models for 3D printing and laser cutting, addressing educational needs at IFRS. |
 | **[Paraelio Music](https://github.com/Paraelio/music-player)** | Native YouTube Music desktop client for Linux. |
