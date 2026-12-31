@@ -1,109 +1,78 @@
-<p align="center">
-  <img src="assets/caetanoag-logo.svg" alt="Caetanoag — Software Developer | Web & Systems — Founder @ Paraelio" width="100%">
-</p>
+# Caetano A. Gonçalves
 
-<p align="center">
-  <b>English</b> · <a href="README.pt.md">Português</a>
-</p>
+**Software Developer | Scientific Computing · Computer Graphics · Robotics**
 
-I am Caetano A. Gonçalves, a software developer and founder of [Paraelio](https://github.com/Paraelio), an independent software organization building practical, efficient and reliable applications and developer tools.
+[Português](README.pt.md) · [LinkedIn](https://linkedin.com/in/caetanoag) · [Repositories](https://github.com/Caetanoag?tab=repositories)
 
-My work spans native Linux applications, self-hosted web software, scientific computing and engineering automation.
+I'm a software developer and a student in the technical program in Internet Computing at IFRS, Campus Rio Grande, Brazil.
 
-**Open to internships and junior software development opportunities.**
+I'm interested in applied mathematics, scientific computing and robotics. My current focus is studying and implementing mathematical models and algorithms, and exploring their behavior through interactive visualizations.
 
-[LinkedIn](https://linkedin.com/in/caetanoag) · [Paraelio](https://github.com/Paraelio) · [Repositories](https://github.com/Caetanoag?tab=repositories)
+**Open to internships, junior software development and applied research opportunities.**
 
-## Selected Projects
+## Project gallery
 
-### [Math2STL](https://github.com/Paraelio/Math2STL)
+<!-- Curated gallery: keep at most six previews, arranged in up to two rows of three. -->
 
-**From mathematical equations to physical models.**
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/Caetanoag/gray-scott-diffusion"><img src="https://raw.githubusercontent.com/Caetanoag/gray-scott-diffusion/main/assets/demonstration.gif" width="240" alt="Emergent patterns in the Gray-Scott simulation"></a>
+      <br>
+      <a href="https://github.com/Caetanoag/gray-scott-diffusion"><strong>Gray-Scott</strong></a>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/Caetanoag/raycasting-dda"><img src="https://raw.githubusercontent.com/Caetanoag/raycasting-dda/main/assets/preview.png" width="240" alt="DDA ray traversal in an environment with obstacles"></a>
+      <br>
+      <a href="https://github.com/Caetanoag/raycasting-dda"><strong>DDA Raycasting</strong></a>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/Caetanoag/lua-marcher"><img src="https://raw.githubusercontent.com/Caetanoag/lua-marcher/main/assets/preview.png" width="240" alt="Metaball visualization using Marching Squares"></a>
+      <br>
+      <a href="https://github.com/Caetanoag/lua-marcher"><strong>Marching Squares</strong></a>
+    </td>
+  </tr>
+</table>
 
-Developed to address educational needs at IFRS, Math2STL combines computational geometry, symbolic analysis and scientific visualization to generate models for 3D printing and laser cutting.
+## Selected personal projects
 
-<p align="center">
-  <a href="https://github.com/Paraelio/Math2STL">
-    <img src="https://raw.githubusercontent.com/Paraelio/Math2STL/main/assets/mount_with_paraelio_logo.png" alt="Mathematical surface mounted on a custom MDF base" width="80%">
-  </a>
-</p>
-
-- Explicit, parametric and implicit surfaces; adaptive meshing and mesh validation.
-- Desktop and CLI interfaces, interactive analysis and manufacturing exports.
-- Automated tests, static analysis and binary releases for Linux and Windows.
-
-**Engineering result:** adaptive meshing reduced a localized-peak sample from 66,560 to 7,848 triangles (88.2% fewer), with measured maximum height error changing from 0.0152 mm to 0.0162 mm. [Benchmark](https://github.com/Paraelio/Math2STL#adaptive-meshing).
-
-Python · PyVista · VTK · Tkinter
-
-[Source](https://github.com/Paraelio/Math2STL) · [Download](https://github.com/Paraelio/Math2STL/releases/latest)
-
-### [Paraelio Music](https://github.com/Paraelio/music-player)
-
-**Native YouTube Music desktop client for Linux.**
-
-A dedicated desktop experience for music discovery, playback, library access and queue management.
-
-<p align="center">
-  <a href="https://github.com/Paraelio/music-player">
-    <img src="https://raw.githubusercontent.com/Paraelio/music-player/main/assets/queue.png" alt="Paraelio Music playback queue" width="80%">
-  </a>
-</p>
-
-- Native C++ and Qt/QML interface with a separate playback backend.
-- Unix domain socket IPC, backend lifecycle management and automatic reconnection.
-- Automated testing, CMake builds, packaging, release checksums and built-in updates.
-
-C++17 · Qt · QML · Linux · IPC
-
-[Source](https://github.com/Paraelio/music-player) · [Download](https://github.com/Paraelio/music-player/releases/latest)
-
-### [Axioma](https://github.com/Paraelio/axioma)
-
-**Self-hosted LaTeX editor for academic and scientific writing.**
-
-A browser-based environment for organizing, writing and compiling LaTeX documents on infrastructure controlled by the user.
-
-<p align="center">
-  <a href="https://github.com/Paraelio/axioma">
-    <img src="https://raw.githubusercontent.com/Paraelio/axioma/main/assets/editor-dark.png" alt="Axioma editor and PDF preview" width="80%">
-  </a>
-</p>
-
-- REST API, request validation, token-based authentication and role-based access control.
-- Server-side PDF compilation, workspaces, file history and comments.
-- Integration tests, container builds and self-hosted deployment.
-
-TypeScript · Bun · Express · PostgreSQL · Docker
-
-[Source](https://github.com/Paraelio/axioma) · [Releases](https://github.com/Paraelio/axioma/releases)
-
-### [Vectra](https://github.com/Caetanoag/Vectra)
-
-A TypeScript library for browser-based 2D graphics, with vector and matrix operations, geometric transformations and drawing primitives built on the Canvas API.
-
-TypeScript · Computer graphics · Linear algebra
-
-## Open Source Contributions
-
-- **[Kalker](https://github.com/PaddiM8/kalker)** — Improved engineering notation, numerical edge cases and overflow handling, with regression tests. [PR #190](https://github.com/PaddiM8/kalker/pull/190) · [PR #192](https://github.com/PaddiM8/kalker/pull/192).
-- **[ytm-player](https://github.com/peternaame-boop/ytm-player)** — Implemented `ytm play-index`, adding CLI and IPC support for selecting tracks by queue position. [PR #198](https://github.com/peternaame-boop/ytm-player/pull/198).
-
-## Technical Skills
-
-| Area | Technologies and practices |
+| Project | Description |
 | --- | --- |
-| Languages | TypeScript, JavaScript, C, C++, Python, Go |
-| Web & Backend | HTML, CSS, Bun, Node.js, Express, REST APIs |
-| Databases | SQL, PostgreSQL, Redis |
-| Systems | Linux, Qt, QML, CMake, Bash, IPC |
-| Infrastructure | Docker, Docker Compose, GitHub Actions, CI/CD |
-| Engineering | Algorithms, data structures, Git, automated testing, technical documentation |
+| **[Gray-Scott Reaction-Diffusion](https://github.com/Caetanoag/gray-scott-diffusion)** | Interactive numerical simulation of the Gray-Scott model using C# and Raylib. |
+| **[DDA Raycasting](https://github.com/Caetanoag/raycasting-dda)** | Grid traversal and ray intersection visualization using Lua and LÖVE. |
+| **[Lua Marcher](https://github.com/Caetanoag/lua-marcher)** | Marching Squares contour extraction and real-time metaball visualization. |
+| **[GraphiCS](https://github.com/Caetanoag/GraphiCS)** | C# library in development for scientific computing, graphics and numerical simulations. |
+| **[Vectra](https://github.com/Caetanoag/Vectra)** | TypeScript library for browser-based 2D graphics and linear algebra. |
+
+## Paraelio
+
+I founded [Paraelio](https://github.com/Paraelio), an open-source organization focused on developing practical software applications through the orchestration of AI coding agents.
+
+| Project | Description |
+| --- | --- |
+| **[Math2STL](https://github.com/Paraelio/Math2STL)** | Converts mathematical equations into physical models for 3D printing and laser cutting, addressing educational needs at IFRS. |
+| **[Paraelio Music](https://github.com/Paraelio/music-player)** | Native YouTube Music desktop client for Linux. |
+| **[Axioma](https://github.com/Paraelio/axioma)** | Self-hosted LaTeX editor for scientific and academic writing. |
+
+## Open-source contributions
+
+- **[Kalker](https://github.com/PaddiM8/kalker):** fixes for engineering notation, including zero, imaginary values and small exponents. [PR #190](https://github.com/PaddiM8/kalker/pull/190) · [PR #192](https://github.com/PaddiM8/kalker/pull/192).
+- **[ytm-player](https://github.com/peternaame-boop/ytm-player):** implemented queue-position selection through the CLI and IPC. [PR #198](https://github.com/peternaame-boop/ytm-player/pull/198).
+
+## Technical background
+
+| Area | Focus |
+| --- | --- |
+| Current development stack | C#, .NET, Raylib-cs, Lua, LÖVE |
+| Implemented algorithms and methods | DDA grid traversal, Marching Squares, discrete Laplacian, explicit Euler integration |
+| Computer graphics and simulation | Scalar fields, grid-based simulations, 2D rendering, vector and matrix operations |
+| Additional programming experience | C, C++, Python, TypeScript, JavaScript and web development |
+| Development practices | Linux, Git, automated testing and technical documentation |
+
+**Currently studying:** applied mathematics, numerical methods, computational geometry and robotic perception.
 
 **Languages:** Portuguese (native) · English (advanced)
 
-**Interests:** Systems programming · Scientific computing · Applied mathematics · Computer graphics · Developer tools
-
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/caetanoag) · [Email](mailto:caetanogoncalves.alves@gmail.com) · [Paraelio](https://github.com/Paraelio)
+[LinkedIn](https://linkedin.com/in/caetanoag) · [Email](mailto:caetanogoncalves.alves@gmail.com)
