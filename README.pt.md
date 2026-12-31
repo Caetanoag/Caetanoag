@@ -30,8 +30,6 @@ Desenvolvido para atender demandas educacionais no IFRS, o Math2STL combina geom
 - Análise matemática interativa, interfaces desktop e CLI e exportação para fabricação.
 - Testes automatizados e binários para Linux e Windows.
 
-**Resultado de engenharia:** no benchmark documentado de uma superfície com pico localizado, a malha adaptativa reduziu a quantidade de triângulos de 66.560 para 7.848 (88,2% a menos), enquanto o erro máximo de altura medido passou de 0,0152 mm para 0,0162 mm. [Benchmark e instruções de reprodução](https://github.com/Paraelio/Math2STL#adaptive-meshing).
-
 Python · PyVista · VTK · Tkinter
 
 [Código-fonte](https://github.com/Paraelio/Math2STL) · [Download](https://github.com/Paraelio/Math2STL/releases/latest)
