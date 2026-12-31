@@ -61,9 +61,15 @@ Fundei a [Paraelio](https://github.com/Paraelio), uma organização open source 
 
 ## Formação técnica e conhecimentos
 
-- **Foco atual:** C#, .NET, Lua, Raylib e LÖVE.
-- **Temas de estudo:** métodos numéricos, álgebra linear, geometria computacional e percepção robótica.
-- **Experiência complementar:** C, C++, Python, TypeScript, JavaScript, desenvolvimento web, Linux e Git.
+| Área | Foco |
+| --- | --- |
+| Tecnologias utilizadas atualmente | C#, .NET, Raylib-cs, Lua, LÖVE |
+| Algoritmos e métodos implementados | Travessia de grades por DDA, Marching Squares, Laplaciano discreto, integração explícita de Euler |
+| Computação gráfica e simulação | Campos escalares, simulações em grades, renderização 2D, operações com vetores e matrizes |
+| Experiência complementar em programação | C, C++, Python, TypeScript, JavaScript e desenvolvimento web |
+| Práticas de desenvolvimento | Linux, Git, testes automatizados e documentação técnica |
+
+**Temas de estudo atuais:** matemática aplicada, métodos numéricos, geometria computacional e percepção robótica.
 
 **Idiomas:** Português (nativo) · Inglês (avançado)
 
