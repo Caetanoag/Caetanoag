@@ -34,9 +34,7 @@ Tenho interesse em matemática aplicada, computação científica e robótica. M
   </tr>
 </table>
 
-## Índice de projetos
-
-### Projetos pessoais
+## Projetos pessoais selecionados
 
 | Projeto | Descrição |
 | --- | --- |
@@ -44,11 +42,9 @@ Tenho interesse em matemática aplicada, computação científica e robótica. M
 | **[DDA Raycasting](https://github.com/Caetanoag/raycasting-dda)** | Visualização de travessia de grades e interseções de raios com Lua e LÖVE. |
 | **[Lua Marcher](https://github.com/Caetanoag/lua-marcher)** | Extração de contornos com Marching Squares e visualização de metaballs em tempo real. |
 | **[GraphiCS](https://github.com/Caetanoag/GraphiCS)** | Biblioteca C# em desenvolvimento para computação científica, computação gráfica e simulações numéricas. |
-| **[LiDAR Visualizer](https://github.com/Caetanoag/lidar-visualizer)** | Experimento inicial de simulação de sensores baseado em raycasting por DDA. |
 | **[Vectra](https://github.com/Caetanoag/Vectra)** | Biblioteca TypeScript para computação gráfica 2D e álgebra linear no navegador. |
-| **[gh-calendar](https://github.com/Caetanoag/gh-calendar)** | Ferramenta CLI em TypeScript para visualizar o calendário de contribuições do GitHub no terminal. |
 
-### Paraelio
+## Paraelio
 
 Fundei a [Paraelio](https://github.com/Paraelio), uma organização open source voltada ao desenvolvimento de aplicações de software por meio da orquestração de agentes de IA.
 
