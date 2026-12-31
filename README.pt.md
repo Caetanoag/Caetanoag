@@ -28,10 +28,10 @@ Projetos desenvolvidos para compreender algoritmos e métodos numéricos na prá
 
 ## Paraelio
 
-Fundei a [Paraelio](https://github.com/Paraelio), uma organização open source voltada ao desenvolvimento e à distribuição de aplicações de software.
+Fundei a [Paraelio](https://github.com/Paraelio), uma organização open source voltada ao desenvolvimento de aplicações de software por meio da orquestração de agentes de IA.
 
-| Projeto | Objetivo | Desenvolvimento |
-| --- | --- | --- |
+| Projeto | Objetivo |
+| --- | --- |
 | **[Math2STL](https://github.com/Paraelio/Math2STL)** | Transforma equações matemáticas em modelos físicos para impressão 3D e corte a laser, atendendo demandas educacionais no IFRS. | Auxílio de IA |
 | **[Paraelio Music](https://github.com/Paraelio/music-player)** | Cliente desktop nativo do YouTube Music para Linux. | Auxílio de IA |
 | **[Axioma](https://github.com/Paraelio/axioma)** | Editor LaTeX self-hosted para escrita científica e acadêmica. | Auxílio de IA |
