@@ -7,23 +7,23 @@
   </clipPath>
   <g clip-path="url(#language-bar)">
     <rect x="25" y="47" width="250" height="8" fill="#808080" />
-    <rect x="25.0000" y="47" width="91.4953" height="8" fill="#3178c6" />
-    <rect x="116.4953" y="47" width="90.4134" height="8" fill="#000080" />
-    <rect x="206.9086" y="47" width="26.1049" height="8" fill="#3572a5" />
-    <rect x="233.0136" y="47" width="18.0707" height="8" fill="#f34b7d" />
-    <rect x="251.0843" y="47" width="11.0527" height="8" fill="#868e96" />
-    <rect x="262.1370" y="47" width="7.2985" height="8" fill="#f1e05a" />
+    <rect x="25.0000" y="47" width="91.9332" height="8" fill="#3178c6" />
+    <rect x="116.9332" y="47" width="90.8462" height="8" fill="#000080" />
+    <rect x="207.7794" y="47" width="26.2299" height="8" fill="#3572a5" />
+    <rect x="234.0093" y="47" width="18.1572" height="8" fill="#f34b7d" />
+    <rect x="252.1665" y="47" width="15.0237" height="8" fill="#868e96" />
+    <rect x="267.1902" y="47" width="3.1129" height="8" fill="#00add8" />
   </g>
   <circle cx="29" cy="74" r="4" fill="#3178c6" />
-  <text x="37" y="78">TypeScript 36.60%</text>
+  <text x="37" y="78">TypeScript 36.77%</text>
   <circle cx="158" cy="74" r="4" fill="#000080" />
-  <text x="166" y="78">Lua 36.17%</text>
+  <text x="166" y="78">Lua 36.34%</text>
   <circle cx="29" cy="97" r="4" fill="#3572a5" />
-  <text x="37" y="101">Python 10.44%</text>
+  <text x="37" y="101">Python 10.49%</text>
   <circle cx="158" cy="97" r="4" fill="#f34b7d" />
-  <text x="166" y="101">C++ 7.23%</text>
+  <text x="166" y="101">C++ 7.26%</text>
   <circle cx="29" cy="120" r="4" fill="#868e96" />
-  <text x="37" y="124">C# 4.42%</text>
-  <circle cx="158" cy="120" r="4" fill="#f1e05a" />
-  <text x="166" y="124">JavaScript 2.92%</text>
+  <text x="37" y="124">C# 6.01%</text>
+  <circle cx="158" cy="120" r="4" fill="#00add8" />
+  <text x="166" y="124">Go 1.25%</text>
 </svg>
